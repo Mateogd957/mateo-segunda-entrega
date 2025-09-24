@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------------------ body ------------------ */
+body {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* ------------------ titulo ------------------ */
+h1 {
+    color: #FF2400;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 20px 0;
+    font-size: 24px;
+    color: #333;
+}
+
+/* ------------------ header ------------------ */
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 70px;
+    height: auto;
+    padding: 2px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ------------------ barra de nav ------------------ */
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FF2400;
+}
+
+/* ------------------ main ------------------ */
+main {
+    text-align: center;
+    margin: 50px auto;
+    padding: 0 20px;
+    max-width: 1200px;
+}
+
+main h2 {
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+main p {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    text-align: center;
+    color: darkgrey;
+    font-size: 20px;
+}
+
+main img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+/* ------------------ grid ------------------ */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.grid-item {
+    background-color: #f8f8f8;
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px black;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px black;
+}
+
+.grid-item h3 {
+    font-size: 22px;
+    color: #FF2400;
+    margin-bottom: 15px;
+}
+
+.grid-item p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+/* ------------------ footer ------------------ */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+footer a:hover {
+    color: #FF2400;
+}
+
+/*------------------formulario------------------*/
+
+.formulario {
+    max-width: 600px;          
+    margin: 50px auto;         
+    padding: 20px;             
+    background-color: #f9f9f9; 
+    border-radius: 8px;        
+}
+
+
+main label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+main input,
+main textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+
+main input:focus,
+main textarea:focus {
+    outline: none;
+    border-color: #FF2400;
+}
+
+
+main textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+main button {
+    width: 100%;
+    padding: 12px;
+    background-color: #FF2400;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+main button:hover {
+    background-color: #e02000;
+}
+
+/*----------------imagen sobre mi----------------*/
+
+.sobre-mi-container img {
+  display: block;      
+  margin: 0 auto;      
+  max-width: 300px;    
+  height: auto; 
+}
+
+
